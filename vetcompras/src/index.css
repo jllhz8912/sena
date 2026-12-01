@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+/* El modo oscuro lo controla el botón de tema (clase .dark en <html>), no solo Windows */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/*
+ * Colores del programa. Las pantallas usan las clases "emerald" (color principal) y
+ * "teal" (secundario). El principal se recalcula en tiempo de ejecución con el color que
+ * cada empresa elige en Configuración (src/utils/tema.ts); estos son los valores de
+ * arranque: azul corporativo y verde azulado neutro.
+ */
+@theme {
+  /* Letras incluidas en el programa (src/fuentes.ts): se ven igual sin internet */
+  --font-sans: 'Inter', 'Segoe UI', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', Consolas, ui-monospace, monospace;
+
+  --color-emerald-50: #eff6ff;
+  --color-emerald-100: #dbeafe;
+  --color-emerald-200: #bfdbfe;
+  --color-emerald-300: #93c5fd;
+  --color-emerald-400: #60a5fa;
+  --color-emerald-500: #3b82f6;
+  --color-emerald-600: #2563eb;
+  --color-emerald-700: #1d4ed8;
+  --color-emerald-800: #1e40af;
+  --color-emerald-900: #1e3a8a;
+  --color-emerald-950: #172554;
+
+  --color-teal-50: #f0fdfa;
+  --color-teal-100: #ccfbf1;
+  --color-teal-200: #99f6e4;
+  --color-teal-300: #5eead4;
+  --color-teal-400: #2dd4bf;
+  --color-teal-500: #14b8a6;
+  --color-teal-600: #0d9488;
+  --color-teal-700: #0f766e;
+  --color-teal-800: #115e59;
+  --color-teal-900: #134e4a;
+  --color-teal-950: #042f2e;
+}
